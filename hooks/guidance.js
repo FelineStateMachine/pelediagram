@@ -183,22 +183,17 @@ const NEW_SYNTAX =
  * The `compact` setting: when a diagram belongs, and the name of every type
  * that draws. No skeletons and no triggers, because the names carry both.
  */
-const compact = (/** @type {(row: Row) => string} */ name) => [
+export const COMPACT = [
   MINIMAL,
   '',
   'A diagram belongs in a reply when the content has a shape the reader would otherwise rebuild in their head, mid-task as much as in a final answer: explaining code just read, planning a change, tracing a bug. Prose stays the better choice when a sentence or a short list carries it.',
   '',
-  'The shape of the content picks the type, and all of these draw: ' + [...CORE, ...MORE, ...EXTRA].map(name).join(', ') + '.',
+  'The shape of the content picks the type, and all of these draw: ' + [...CORE, ...MORE, ...EXTRA].map(row => `\`${row.type}\``).join(', ') + '.',
   '',
   NEW_SYNTAX,
   '',
   'No colors or `style` lines: the renderer themes the diagram.',
 ].join('\n')
-
-export const COMPACT = compact(row => `\`${row.type}\``)
-
-/** An arm for the ablation only: `compact` with each type's trigger beside its name, to see which types need one. */
-export const TRIGGERS = compact(row => `\`${row.type}\` (${row.when})`)
 
 // What the ablation's `types` and `syntax` groups say each type needs, on
 // claude-fable-5-2 and claude-opus-5-5. Most are reached for and written

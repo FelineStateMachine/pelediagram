@@ -14,15 +14,16 @@ const BAD = 'flowchart LR\n  A[Draft --> B'
 const stop = (message, active = false, args = []) =>
   run('check.mjs', args, JSON.stringify({ stop_hook_active: active, last_assistant_message: message }))
 
-test('context: full, compact, minimal and off', () => {
+test('context: tuned, full, compact, minimal and off', () => {
   const context = level => {
     const { stdout } = run('context.mjs', level ? [level] : [])
     return stdout ? JSON.parse(stdout).hookSpecificOutput.additionalContext : undefined
   }
   assert.match(context(), /sequenceDiagram/)
-  assert.equal(context('full'), context())
+  assert.equal(context('tuned'), context())
+  assert.ok(context().length < context('full').length / 2)
   assert.match(context('compact'), /wardley-beta/)
-  assert.ok(context('compact').length < context().length / 2)
+  assert.ok(context('compact').length < context().length)
   assert.match(context('minimal'), /mermaid/)
   assert.doesNotMatch(context('minimal'), /sequenceDiagram/)
   assert.equal(context('off'), undefined)

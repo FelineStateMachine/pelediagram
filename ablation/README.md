@@ -28,15 +28,18 @@ enough to get a diagram, but then about half of them are flowcharts.
 
 ## The arms
 
-Each is a value of the plugin's `guidance` option. The text is in
-`../hooks/guidance.js`.
+Each is a value of the plugin's `guidance` option, and the text is in
+`../hooks/guidance.js`. The exception is `triggers`: it was a setting only
+for this comparison and has since been removed, so its runs are on record but
+`run.mjs` no longer makes new ones. Its text is in the history of
+`guidance.js`, up to commit 9bf6268.
 
 | Arm | What Claude is told |
 | --- | --- |
 | `off` | nothing |
 | `minimal` | one sentence: mermaid blocks in a reply are drawn inline |
 | `compact` | that, when a diagram belongs, and the bare name of all 32 types |
-| `triggers` | `compact` with a phrase beside each name saying what it is for (exists only for this comparison) |
+| `triggers` | `compact` with a phrase beside each name saying what it is for (removed after this comparison) |
 | `tuned` | `compact`, with a phrase for the 2 types that need one and a worked skeleton for the 8 that need one |
 | `full` | when and when not, a phrase and a worked skeleton for all 32 types, and writing rules |
 

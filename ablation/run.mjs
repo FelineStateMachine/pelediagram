@@ -15,7 +15,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { COMPACT, GUIDANCE, MINIMAL, TRIGGERS, TUNED } from '../hooks/guidance.js'
+import { COMPACT, GUIDANCE, MINIMAL, TUNED } from '../hooks/guidance.js'
 import { ARMS, CONDS, key, loadRuns } from './runs.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
@@ -35,7 +35,8 @@ const prompts = JSON.parse(readFileSync(join(here, 'prompts.json'), 'utf8'))
   .filter(p => !GROUPS || GROUPS.includes(p.group))
 
 // Which text each arm was given, so a later change to the guidance cannot pass for the one that was run.
-const TEXT = { off: '', minimal: MINIMAL, compact: COMPACT, triggers: TRIGGERS, tuned: TUNED, full: GUIDANCE }
+// `triggers` is on record but no longer a setting of the plugin, so it has no text and is not run.
+const TEXT = { off: '', minimal: MINIMAL, compact: COMPACT, tuned: TUNED, full: GUIDANCE }
 const textId = arm => createHash('sha256').update(TEXT[arm]).digest('hex').slice(0, 8)
 
 const settings = arm =>
@@ -83,7 +84,7 @@ function run(arm, p, rep) {
   })
 }
 
-const armsFor = p => (COND ? (p.group === 'syntax' ? ['minimal', 'compact', 'tuned', 'full'] : ARMS) : p.arms ?? ARMS).filter(arm => !WANT || WANT.includes(arm))
+const armsFor = p => (COND ? (p.group === 'syntax' ? ['minimal', 'compact', 'tuned', 'full'] : ARMS) : p.arms ?? ARMS).filter(arm => arm in TEXT && (!WANT || WANT.includes(arm)))
 const jobs = []
 for (let rep = 1; rep <= REPS; rep++) for (const p of prompts) for (const arm of armsFor(p)) jobs.push([arm, p, rep])
 const tally = { ok: 0, skip: 0, fail: 0 }

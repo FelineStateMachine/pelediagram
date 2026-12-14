@@ -10,7 +10,7 @@ MCP tool, so there is nothing for the model to overlook:
 
 | Hook | Kind | What it does |
 | --- | --- | --- |
-| `SessionStart` | command hook, `scripts/context.mjs` | Gives Claude the guidance as context at the start of the conversation, and again after `/clear` or a compaction: when a diagram earns its place, which type fits which shape of content, how to write one that reads well. |
+| `SessionStart` | command hook, `scripts/context.mjs` | Gives Claude the guidance as context at the start of the conversation, and again after `/clear` or a compaction: when a diagram earns its place, every type that draws, and how to write the ones that are easy to get wrong. |
 | `ui.render` on `AssistantMessage` | mod, `hooks/register.ts` | Replaces each closed, top-level mermaid block that parses with its SVG. Prose around it is drawn as before. |
 | `Stop` | command hook, `scripts/check.mjs` | Parses every mermaid block in the reply that ended the turn. One that fails sends Pele's error (line, column, offending line) back to Claude, which gets one more go. |
 
@@ -33,20 +33,20 @@ the parse check work everywhere.
 
 | Option | Values | Default |
 | --- | --- | --- |
-| `guidance` | `full`, `tuned`, `compact`, `minimal`, `off` | `full` |
+| `guidance` | `tuned`, `full`, `compact`, `minimal`, `off` | `tuned` |
 | `check` | `true`, `false` | `true` |
 
 | `guidance` | What Claude is told | Tokens |
 | --- | --- | --- |
-| `full` | when a diagram belongs and when it does not, a worked skeleton for every one of the 32 types Pele draws, and how to write one that reads well | about 2,960 |
-| `tuned` | when a diagram belongs, the name of every type, and a skeleton only for the 8 types that are written wrongly or avoided without one | about 1,130 |
+| `tuned` | when a diagram belongs, the name of every one of the 32 types Pele draws, and a worked skeleton only for the 8 types that are written wrongly or avoided without one | about 1,130 |
+| `full` | when a diagram belongs and when it does not, a worked skeleton for every type, and how to write one that reads well | about 2,960 |
 | `compact` | when a diagram belongs and the name of every type | about 610 |
 | `minimal` | only that mermaid blocks render inline | about 110 |
 | `off` | nothing | 0 |
 
-In the ablation `tuned` drew the expected type as often as `full` (90 and 87
-of 96 runs across the 32 types, on claude-opus-5-5) for 38% of the tokens.
-`triggers` is also accepted; it exists only for the ablation.
+`tuned` is the default because in the ablation it drew the expected type as
+often as `full` (90 and 87 of 96 runs across the 32 types, on
+claude-opus-5-5) for 38% of the tokens.
 
 An option that is not set uses its default. The hooks read options from the
 `CLAUDE_PLUGIN_OPTION_*` variables Claude Code sets, not from
