@@ -1,0 +1,44 @@
+// Tests for the two command hooks. Run: node --test scripts/
+import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
+import { dirname, join } from 'node:path'
+import { test } from 'node:test'
+import { fileURLToPath } from 'node:url'
+
+const here = dirname(fileURLToPath(import.meta.url))
+const run = (script, args, input = '') =>
+  spawnSync(process.execPath, [join(here, script), ...args], { input, encoding: 'utf8' })
+const fenced = source => '```mermaid\n' + source + '\n```'
+const GOOD = 'flowchart LR\n  A[Draft] --> B[Published]'
+const BAD = 'flowchart LR\n  A[Draft --> B'
+const stop = (message, active = false, args = []) =>
+  run('check.mjs', args, JSON.stringify({ stop_hook_active: active, last_assistant_message: message }))
+
+test('context: full, compact, minimal and off', () => {
+  const context = level => {
+    const { stdout } = run('context.mjs', level ? [level] : [])
+    return stdout ? JSON.parse(stdout).hookSpecificOutput.additionalContext : undefined
+  }
+  assert.match(context(), /sequenceDiagram/)
+  assert.equal(context('full'), context())
+  assert.match(context('compact'), /wardley-beta/)
+  assert.ok(context('compact').length < context().length / 2)
+  assert.match(context('minimal'), /mermaid/)
+  assert.doesNotMatch(context('minimal'), /sequenceDiagram/)
+  assert.equal(context('off'), undefined)
+})
+
+test('check: a broken diagram is sent back with its position', () => {
+  const out = JSON.parse(stop('Flow:\n\n' + fenced(BAD)).stdout)
+  assert.equal(out.decision, 'block')
+  assert.match(out.reason, /line 2/)
+})
+
+test('check: a good diagram, a second try, the option off, and bad input all end the turn', () => {
+  assert.equal(stop(fenced(GOOD)).stdout, '')
+  assert.equal(stop(fenced(BAD), true).stdout, '')
+  assert.equal(stop(fenced(BAD), false, ['false']).stdout, '')
+  const garbage = run('check.mjs', [], 'not json')
+  assert.equal(garbage.stdout, '')
+  assert.equal(garbage.status, 0)
+})

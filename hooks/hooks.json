@@ -1,0 +1,37 @@
+{
+  "modules": [
+    "./register.ts"
+  ],
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/context.mjs",
+              "${user_config.guidance}"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PLUGIN_ROOT}/scripts/check.mjs",
+              "${user_config.check}"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
