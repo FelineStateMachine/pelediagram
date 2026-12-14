@@ -33,20 +33,41 @@ the parse check work everywhere.
 
 | Option | Values | Default |
 | --- | --- | --- |
-| `guidance` | `full`, `compact` (when a diagram belongs and the name of every type that draws, about 590 tokens), `minimal` (only that mermaid blocks render inline), `off` | `full` |
+| `guidance` | `full`, `tuned`, `compact`, `minimal`, `off` | `full` |
 | `check` | `true`, `false` | `true` |
+
+| `guidance` | What Claude is told | Tokens |
+| --- | --- | --- |
+| `full` | when a diagram belongs and when it does not, a worked skeleton for every one of the 32 types Pele draws, and how to write one that reads well | about 2,960 |
+| `tuned` | when a diagram belongs, the name of every type, and a skeleton only for the 8 types that are written wrongly or avoided without one | about 1,130 |
+| `compact` | when a diagram belongs and the name of every type | about 610 |
+| `minimal` | only that mermaid blocks render inline | about 110 |
+| `off` | nothing | 0 |
+
+In the ablation `tuned` drew the expected type as often as `full` (90 and 87
+of 96 runs across the 32 types, on claude-opus-5-5) for 38% of the tokens.
+`triggers` is also accepted; it exists only for the ablation.
+
+An option that is not set uses its default. The hooks read options from the
+`CLAUDE_PLUGIN_OPTION_*` variables Claude Code sets, not from
+`${user_config.*}` arguments, because an argument naming an unset option
+fails the whole hook.
 
 ## Cost
 
-The guidance is fixed text of about 1,500 tokens, given once at the start of
-the conversation, so it is part of the cached prefix of every later request.
-A changed `guidance` option takes effect at the next session start.
+The guidance is fixed text, given once at the start of the conversation, so it
+is part of the cached prefix of every later request. It is not repeated: in
+the ablation it still worked 19 turns and 150,000 tokens later, and a
+per-turn reminder added nothing. A changed `guidance` option takes effect at
+the next session start.
 
 ## Changing the guidance
 
-`hooks/guidance.js` holds it: `CORE` rows are taught with a worked skeleton,
-`MORE` rows by name. The tests render every skeleton, so a row that stops
-parsing fails them.
+`hooks/guidance.js` holds it. `CORE`, `MORE` and `EXTRA` are the rows: a type,
+the shape of content it is for, and the smallest source that draws one. `full`
+shows every row; `tuned` shows a row's phrase or skeleton only if the type is
+in `BY_TRIGGER` or `BY_SKELETON`. The tests render every skeleton, so a row
+that stops parsing fails them.
 
 ## Tests
 
@@ -55,9 +76,10 @@ parsing fails them.
 
 ## Ablation
 
-`ablation/` holds the harness and results that compare the `guidance` settings
-prompt by prompt and type by type. See `ablation/README.md`. It also runs a
-`triggers` setting, which exists only for that comparison.
+`ablation/` holds the harness, every reply and the scores behind the numbers
+above: the guidance settings compared type by type on two models, which
+types need a skeleton, and whether SessionStart is the right place for the
+text. See `ablation/README.md`.
 
 ## Updating Pele
 
