@@ -2,13 +2,14 @@
 // Stop hook: parses every mermaid block in the reply that ended the turn. One
 // that fails sends Pele's error back to Claude, which gets one more go at it.
 //
-// argv[2] is the plugin's `check` option; "false" turns the check off.
+// The plugin's `check` option, from CLAUDE_PLUGIN_OPTION_CHECK (see context.mjs)
+// or argv[2]; "false" turns the check off.
 // Any fault here exits 0 with no output: a parser problem never holds a turn open.
 import { mermaidBlocks } from '../hooks/fences.js'
 import { draw } from '../hooks/draw.js'
 
 try {
-  if (process.argv[2] === 'false') process.exit(0)
+  if ((process.argv[2] || process.env.CLAUDE_PLUGIN_OPTION_CHECK) === 'false') process.exit(0)
   let stdin = ''
   for await (const chunk of process.stdin) stdin += chunk
   const input = JSON.parse(stdin)

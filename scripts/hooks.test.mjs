@@ -6,8 +6,8 @@ import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 
 const here = dirname(fileURLToPath(import.meta.url))
-const run = (script, args, input = '') =>
-  spawnSync(process.execPath, [join(here, script), ...args], { input, encoding: 'utf8' })
+const run = (script, args, input = '', env = {}) =>
+  spawnSync(process.execPath, [join(here, script), ...args], { input, encoding: 'utf8', env: { PATH: process.env.PATH, ...env } })
 const fenced = source => '```mermaid\n' + source + '\n```'
 const GOOD = 'flowchart LR\n  A[Draft] --> B[Published]'
 const BAD = 'flowchart LR\n  A[Draft --> B'
@@ -26,6 +26,19 @@ test('context: full, compact, minimal and off', () => {
   assert.match(context('minimal'), /mermaid/)
   assert.doesNotMatch(context('minimal'), /sequenceDiagram/)
   assert.equal(context('off'), undefined)
+})
+
+test('options: read from the environment Claude Code sets, with defaults when unset', () => {
+  const context = env => {
+    const { stdout } = run('context.mjs', [], '', env)
+    return stdout ? JSON.parse(stdout).hookSpecificOutput.additionalContext : undefined
+  }
+  assert.match(context({}), /sequenceDiagram/)
+  assert.equal(context({ CLAUDE_PLUGIN_OPTION_GUIDANCE: 'off' }), undefined)
+  assert.doesNotMatch(context({ CLAUDE_PLUGIN_OPTION_GUIDANCE: 'minimal' }), /sequenceDiagram/)
+  const input = JSON.stringify({ stop_hook_active: false, last_assistant_message: fenced(BAD) })
+  assert.match(run('check.mjs', [], input, {}).stdout, /block/)
+  assert.equal(run('check.mjs', [], input, { CLAUDE_PLUGIN_OPTION_CHECK: 'false' }).stdout, '')
 })
 
 test('check: a broken diagram is sent back with its position', () => {

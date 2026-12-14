@@ -8,6 +8,6 @@
 export const REMINDER =
   'Reminder: a ```mermaid block in a reply is drawn inline as a diagram. Use one where the answer has a shape; skip it where a sentence or a short list carries it.'
 
-if (process.argv[2] !== 'false') {
+if ((process.argv[2] || process.env.CLAUDE_PLUGIN_OPTION_REMIND) !== 'false') {
   process.stdout.write(JSON.stringify({ hookSpecificOutput: { hookEventName: 'UserPromptSubmit', additionalContext: REMINDER } }))
 }
