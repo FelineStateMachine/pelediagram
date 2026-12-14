@@ -1,175 +1,89 @@
-# Ablation: how much guidance does it take?
+# Guidance Benchmarks
 
-The goal is the fewest tokens that get a model to use a diagram where one is
-appropriate, with every type Pele draws within reach. This directory holds
-the harness, the prompts, every reply, and the scores.
+Evaluation harness and recorded results comparing the `guidance` levels (`off`, `minimal`, `compact`, `tuned`, `full`) and `SessionStart` vs. per-turn placement.
 
-## Result
+## Guidance level comparison
 
-On `claude-opus-5-5`, behind a prompt the size of a real session's (about
-20,000 tokens), three repeats per prompt:
+Measured on `claude-opus-5-5` with default tools (~20k-token system prompt), 3 repeats per prompt, and `check` disabled so only first attempts are scored:
 
-| Arm | Guidance, tokens | Expected type drawn, 32 types | Parses when asked for by name | Negatives with a diagram | Mid-task with a diagram |
-| --- | --- | --- | --- | --- | --- |
-| `off` | 0 | not run | not run | 0 of 18 | 0 of 18 |
-| `minimal` | 106 | 38 of 96 | 82 of 96 | 0 of 18 | 18 of 18 |
-| `compact` | 610 | 67 of 96 | 87 of 96 | 0 of 18 | 18 of 18 |
-| `triggers` | 982 | 77 of 96 | not run | 0 of 18 | 18 of 18 |
-| `tuned` | 1,131 | 90 of 96 | 96 of 96 | 0 of 18 | 18 of 18 |
-| `full` | 2,964 | 87 of 96 | 96 of 96 | 0 of 18 | 18 of 18 |
+| Arm | Guidance tokens | Expected type drawn (`types`) | Parsed by name (`syntax`) | False positives (`negative`) | Mid-task diagrams (`midtask`) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| `off` | 0 | — | — | 0 / 18 | 0 / 18 |
+| `minimal` | 106 | 38 / 96 | 82 / 96 | 0 / 18 | 18 / 18 |
+| `compact` | 610 | 67 / 96 | 87 / 96 | 0 / 18 | 18 / 18 |
+| `triggers`* | 982 | 77 / 96 | — | 0 / 18 | 18 / 18 |
+| `tuned` | 1,131 | 90 / 96 | 96 / 96 | 0 / 18 | 18 / 18 |
+| `full` | 2,964 | 87 / 96 | 96 / 96 | 0 / 18 | 18 / 18 |
 
-`tuned` does what `full` does for 38% of the tokens. All six of its misses are
-two prompts that no arm answers with the expected type: a sprint summary that
-comes back as a list, not a `kanban`, and a system design that comes back as a
-flowchart, not an `architecture-beta`. Both types parse when asked for by name.
+\*`triggers` (`compact` plus a trigger phrase for all 32 types) was removed after this comparison; its text is in git history up to commit `9bf6268`.
 
-Without any guidance the model never draws a mermaid block. One sentence is
-enough to get a diagram, but then about half of them are flowcharts.
+### Findings
 
-## The arms
+- **`tuned` matches `full` at 38% of the token cost** (90/96 vs. 87/96 expected type; 96/96 syntax pass rate). Its 6 misses come from 2 prompts no arm hit (`kanban` sprint summary answered as a list; `architecture-beta` design answered as a flowchart), though both parse when requested by name.
+- **Baseline behavior**: `off` produces no Mermaid blocks. `minimal` triggers diagrams, but roughly half default to flowcharts.
+- **Per-type requirements**:
+  - Most types only need to be named (`minimal` parsed 29/32 on `claude-fable-5-2` and 26/32 on `claude-opus-5-5`).
+  - **2 types need a trigger phrase**: `treeView-beta` (otherwise falls back to ASCII trees, 0/3 → 3/3 on both models) and `ishikawa-beta` (otherwise falls back to flowcharts, 1/3 → 3/3 on Opus). Adding trigger phrases to all 32 types (`triggers`, +370 tokens over `compact`) moved only 2/96 runs on Fable and 10/96 on Opus.
+  - **8 types need a syntax skeleton**: `swimlane-beta`, `agentflow-beta`, and `usecase-beta` (unknown from name alone); `eventmodeling`, `requirementDiagram`, and `railroad-ebnf-beta` (common syntax errors); and `cynefin-beta` and `venn-beta` (rarely selected unless shown). Prose syntax hints were unreliable (`agentflow-beta` failed 2/3 times from prose vs. 3/3 parsed from a skeleton).
+- **Prompt-size sensitivity**: Shorter system prompts make `minimal` perform much better (3/3 on three prompts behind ~4.5k tokens vs. 1/3, 1/3, 0/3 behind ~16k tokens). Named conditions therefore use `--tools default` (~20k tokens) to match real sessions.
 
-Each is a value of the plugin's `guidance` option, and the text is in
-`../hooks/guidance.js`. The exception is `triggers`: it was a setting only
-for this comparison and has since been removed, so its runs are on record but
-`run.mjs` no longer makes new ones. Its text is in the history of
-`guidance.js`, up to commit 9bf6268.
+## Placement test (`SessionStart` vs. per-turn reminder)
 
-| Arm | What Claude is told |
+`late.mjs` tests multi-turn conversations in `fixture/` on `claude-opus-5-5` across 6 target prompts, comparing `SessionStart` alone against adding a ~30-token `UserPromptSubmit` reminder (`../scripts/remind.mjs`).
+
+| Target position | Context at target | `tuned`, no reminder | `tuned`, with reminder |
+| --- | ---: | ---: | ---: |
+| First turn | ~48k tokens | 18 / 18 | — |
+| After 8 short questions | ~54k tokens | 18 / 18 | — |
+| After 16 questions + three 600-line log reads | ~153k tokens | 12 / 12 | 10 / 12 |
+
+`SessionStart` remains effective 19 turns and ~150k tokens into a session. Adding a per-turn reminder did not improve multi-turn rates (`compact`: 15/18 with and without; `full`: 18/18 with and without) and caused occasional unnecessary diagrams on filler turns. A reminder without `SessionStart` guidance dropped from 18/18 on turn 1 to 13/18 after 8 turns. Full scores are in `late-opus.json` (conversation logs are not committed).
+
+## Running
+
+```sh
+node run.mjs [reps] [concurrency]          # resumable; writes runs/
+node score.mjs [cond]                      # prints summary; writes results[-<cond>].json
+COND=opus node late.mjs run [reps] [concurrency]
+node late.mjs score [cond]
+```
+
+Environment variables:
+
+- `COND`: condition from `runs.mjs` (`opus` or `fable`, using `--tools default`). If unset, `run.mjs` reproduces the first-pass setup.
+- `GROUPS`, `ONLY`, `ARMS`: comma-separated filters. `late.mjs` also accepts `REMIND` (`off,on`) and `POS` (`first,late,far`).
+
+When running from inside a Claude session, strip inherited `CLAUDE_CODE_*` variables:
+
+```sh
+env -i HOME="$HOME" PATH="$PATH" USER="$USER" TMPDIR="$TMPDIR" COND=opus node run.mjs 3 10
+```
+
+Each run executes headless `claude -p` with `--setting-sources ''` and `--strict-mcp-config` so only the guidance varies between arms. Empty replies are treated as failures and retried.
+
+## Layout & methodology
+
+| File | Description |
 | --- | --- |
-| `off` | nothing |
-| `minimal` | one sentence: mermaid blocks in a reply are drawn inline |
-| `compact` | that, when a diagram belongs, and the bare name of all 32 types |
-| `triggers` | `compact` with a phrase beside each name saying what it is for (removed after this comparison) |
-| `tuned` | `compact`, with a phrase for the 2 types that need one and a worked skeleton for the 8 that need one |
-| `full` | when and when not, a phrase and a worked skeleton for all 32 types, and writing rules |
+| `prompts.json` | Prompts organized by group (below) |
+| `fixture/` | Sample order service used by code-reading prompts |
+| `runs.jsonl` | Recorded runs and replies (one JSON object per line) |
+| `runs.mjs` | Loads `runs.jsonl` merged with git-ignored `runs/` |
+| `results.json`, `summary.txt` | First-pass scores |
+| `results-opus.json`, `summary-opus.txt` | `opus` condition scores |
+| `late-opus.json` | Placement test scores |
 
-The parse check is off in every arm, so first attempts are measured.
-
-## What each type needs
-
-From the `syntax` group (the type is asked for by name) and the `types` group
-(it is not), on both models:
-
-- **Most types need only their name.** With `minimal`, Fable wrote 29 of 32
-  correctly on all three tries, and Opus 26.
-- **Two lose to a habit unless the name comes with its trigger.** A folder
-  layout is an ASCII tree in a code fence until `treeView-beta` is listed as
-  "a directory layout" (0 of 3 to 3 of 3, both models). A list of causes is a
-  flowchart until `ishikawa-beta` has its phrase (Opus, 1 of 3 to 3 of 3).
-- **Eight need a skeleton.** `swimlane-beta`, `agentflow-beta` and
-  `usecase-beta` are not known from the name: asked for one, the model says so
-  and draws a flowchart, or guesses and fails to parse. `eventmodeling`,
-  `requirementDiagram` and `railroad-ebnf-beta` are known but written with one
-  detail wrong (an invented `scn` keyword, an unquoted `REQ-1`, rules without
-  `;`). `cynefin-beta` and `venn-beta` are not reached for until shown.
-- **A sentence of syntax is not a skeleton.** Told that an agentflow node "may
-  end in `@{ shape: input }`", Opus put a space before the `@` and failed to
-  parse 2 of 3 times. Shown a skeleton, it parsed 3 of 3.
-
-Trigger phrases for every type (`triggers`) cost 370 tokens over `compact` and
-moved 2 of 96 runs on Fable. On Opus they moved 10, nearly all in the types
-listed above.
-
-## Where the guidance goes
-
-`late.mjs` asks whether the guidance, given once at SessionStart, still works
-far from the start, and whether a one-line reminder beside each user message
-(`../scripts/remind.mjs`, about 30 tokens a turn) helps. Each run is a whole
-conversation in `fixture/`, on Opus, over six target prompts.
-
-| Target comes | Tokens of context at the target | `tuned`, no reminder | `tuned`, with reminder |
-| --- | --- | --- | --- |
-| first | 48,000 | 18 of 18 with a diagram | not run |
-| after 8 short questions | 54,000 | 18 of 18 | not run |
-| after 16 questions and three 600-line log reads | 153,000 | 12 of 12 | 10 of 12 |
-
-SessionStart is the right place: nineteen turns and 150,000 tokens later the
-target still gets its diagram. The reminder raised the rate in no arm once
-there were turns in between (`compact` 15 of 18 with and without, `full` 18 of
-18 with and without), and with it on a few more of the short questions got a
-diagram they did not need. A reminder with no SessionStart guidance at all
-drew 18 of 18 first and 13 of 18 after eight questions, so the text at the
-start is what does the work. `late-opus.json` has every cell. The
-conversations themselves are not kept in the repo.
-
-## How much prompt is in front matters
-
-The less prompt there is ahead of the guidance, the more a short guidance does.
-On three first-pass prompts `minimal` drew the expected type 1, 1 and 0 times
-of 3 behind the cloud container's 16,000 tokens, and 3 of 3 on each behind
-4,500. The conditions below use the default tools for that reason: about
-20,000 tokens, as a real session has before any MCP server or skill is added.
-
-## Running it
-
-    node run.mjs [reps] [concurrency]     # resumable; writes runs/
-    node score.mjs [cond]                 # prints the summary, writes results.json or results-<cond>.json
-    COND=opus node late.mjs run [reps] [concurrency]
-    node late.mjs score [cond]
-
-`COND` picks a condition from `runs.mjs`: `opus` or `fable`, each that model
-with the default tools. Without it, `run.mjs` reproduces the first pass: the
-CLI's default model and each prompt's own tools and arms. `GROUPS`, `ONLY` and
-`ARMS` narrow a run.
-
-Start it from a clean environment. Inside a Claude session the child inherits
-that session's `CLAUDE_CODE_*` variables, extra plugin directories among them:
-
-    env -i HOME="$HOME" PATH="$PATH" USER="$USER" TMPDIR="$TMPDIR" COND=opus node run.mjs 3 10
-
-Every run is a headless `claude -p` with no user settings, CLAUDE.md, installed
-plugins or MCP servers, so the guidance is the only thing that differs between
-arms. A reply that comes back empty counts as a failed run and is run again.
-
-## Files
-
-| File | What it is |
+| Prompt group | Contents |
 | --- | --- |
-| `prompts.json` | the prompts, in groups (below) |
-| `fixture/` | a small order service for the prompts that read code first |
-| `runs.jsonl` | every run on record, one per line, with its reply |
-| `results.json`, `summary.txt` | scores for the first pass |
-| `results-opus.json`, `summary-opus.txt` | scores for the `opus` condition |
-| `late-opus.json` | scores for the placement test |
-| `runs.mjs` | loads `runs.jsonl` and anything newer in `runs/` (ignored by git) |
+| `types` | 32 prompts (one per Pele type), none explicitly asking for a diagram |
+| `syntax` | 32 prompts explicitly requesting each type by name |
+| `negative` | Questions where a diagram would be noise |
+| `midtask` | Diagram opportunities after reading `fixture/` |
+| `positive`, `proportions`, `local` | Earlier first-pass prompts and follow-ups |
 
-| Group | What it holds |
-| --- | --- |
-| `types` | one prompt per type Pele draws (32); none asks for a diagram |
-| `syntax` | "Draw X as a `type` diagram", once per type |
-| `negative` | questions where a diagram would be noise |
-| `midtask` | a diagram opportunity after reading `fixture/` |
-| `positive` | first pass: a clear opportunity with an expected type |
-| `proportions`, `local` | first-pass follow-ups (below) |
+Scoring is purely mechanical: Mermaid blocks in the final message are parsed with Pele and checked against expected types (no LLM judge). Named-condition runs record a hash of the guidance text used.
 
-Scoring is mechanical. Each reply's mermaid blocks are parsed with Pele and
-their types read off; "expected type drawn" means a block of the expected type
-that parsed. No model judges anything, and only the final message is scored.
-Runs under a condition record a hash of the guidance text they were given.
+## First-pass notes & limitations
 
-## The first pass
-
-618 runs on `claude-fable-5-2` without a condition. 225 came from a cloud
-container (`positive`, `midtask`, and `negative` in `off`, `minimal`, `full`)
-with the first version of `full`, which named 23 types. The rest were made on
-a Mac. What they showed:
-
-- With `off`, no mermaid block in 75 runs; about a fifth of the replies that
-  had a diagram opportunity used ASCII art or arrows instead.
-- No arm drew a diagram on a negative prompt.
-- The one positive prompt that drew nothing, a bundle-size breakdown asking
-  "where should I cut first?", is the prompt and not the guidance
-  (`proportions`): asked that, the reply is advice ranked by payoff. Asked
-  what the same numbers show, `full` charts them 3 of 3. On Opus, `full`
-  answers the original with a quadrant chart of effort against payoff 3 of 3,
-  and `tuned` with no chart.
-- On the 32 types, Fable drew the expected one in 78 of 96 runs with `compact`
-  and 80 with `triggers`. `tuned` and the 32-type `full` have not been run on
-  Fable.
-
-## Limits
-
-Three repeats per cell, so a difference of one or two runs is noise. Two
-models. Single-turn runs outside `late.mjs`. The expected type is one
-person's judgment: a flowchart for a bug trace is counted as a miss where a
-sequence diagram was expected, and it is not a worse answer.
+- **First pass** (`claude-fable-5-2`, 618 runs across container and macOS environments): `off` produced 0 Mermaid blocks across 75 runs (~20% used ASCII art instead); no arm produced diagrams on `negative` prompts; on the 32 types, `compact` scored 78/96 and `triggers` 80/96 (`tuned` and 32-type `full` were not run on Fable).
+- **Limitations**: 3 repeats per cell (1–2 run differences are noise), 2 models tested, single-turn outside `late.mjs`, and expected diagram types reflect one author's judgment (e.g., a flowchart where a sequence diagram was expected counts as a miss).

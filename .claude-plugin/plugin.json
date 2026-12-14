@@ -2,12 +2,12 @@
   "name": "pele-diagrams",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "Renders mermaid blocks in replies inline with Pele, tells Claude when a diagram earns its place, and sends parse errors back for a fix",
+  "description": "Render Mermaid blocks inline as SVGs with Pele, guide Claude on diagram usage, and auto-retry syntax errors.",
   "userConfig": {
     "guidance": {
       "type": "string",
       "title": "Diagram guidance",
-      "description": "How much Claude is told about diagrams: tuned (when to use one, the name of every type that draws, and a worked example only for the types that need one), full (a worked example for every type, and how to write one), compact (when to use one and the names), minimal (only that mermaid blocks render inline), or off.",
+      "description": "Context injected at session start: tuned (default, ~1.1k tokens), full (all 32 examples, ~3k tokens), compact (names only, ~610 tokens), minimal (inline rendering note only, ~110 tokens), or off.",
       "default": "tuned",
       "options": [
         "tuned",
@@ -19,8 +19,8 @@
     },
     "check": {
       "type": "boolean",
-      "title": "Send parse errors back",
-      "description": "When a reply ends the turn with a mermaid block that does not parse, send the error back to Claude for one retry.",
+      "title": "Check diagram syntax",
+      "description": "Validate Mermaid blocks at turn end and return parse errors to Claude for one retry.",
       "default": true
     }
   }

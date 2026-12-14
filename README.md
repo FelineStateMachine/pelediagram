@@ -1,87 +1,56 @@
 # pele-diagrams
 
-Draws the ```mermaid blocks in Claude's replies as diagrams, inline, and makes
-diagrams part of how Claude answers rather than something it has to remember
-to reach for. Rendering is done by [Pele](https://pele.run), vendored in
-`hooks/vendor/` (MIT, no dependencies, no network).
+A Claude Code plugin that renders `mermaid` code blocks inline as SVGs using [Pele](https://pele.run).
 
-Three hooks, one at each point a diagram passes through. None is a skill or an
-MCP tool, so there is nothing for the model to overlook:
+- **Offline inline rendering**: Pele is vendored in `hooks/vendor/` (MIT, zero dependencies, no network requests) with automatic light/dark theming and links/images disabled.
+- **Session diagram guidance**: Injects lightweight context at session start so Claude uses diagrams when useful and knows all 32 supported diagram types.
+- **Automatic syntax recovery**: Checks Mermaid blocks at the end of a turn and returns parse errors to Claude for a single retry.
 
-| Hook | Kind | What it does |
+## Compatibility & requirements
+
+- **Inline rendering**: Claude desktop app (Code tab) and VS Code extension. Terminal and mobile display raw Mermaid source; guidance and syntax checking work everywhere.
+- **Node.js 18+** on `PATH`: required for the guidance and syntax-check hooks (rendering itself has no external dependencies).
+
+## How it works
+
+| Component | Hook | Behavior |
 | --- | --- | --- |
-| `SessionStart` | command hook, `scripts/context.mjs` | Gives Claude the guidance as context at the start of the conversation, and again after `/clear` or a compaction: when a diagram earns its place, every type that draws, and how to write the ones that are easy to get wrong. |
-| `ui.render` on `AssistantMessage` | mod, `hooks/register.ts` | Replaces each closed, top-level mermaid block that parses with its SVG. Prose around it is drawn as before. |
-| `Stop` | command hook, `scripts/check.mjs` | Parses every mermaid block in the reply that ended the turn. One that fails sends Pele's error (line, column, offending line) back to Claude, which gets one more go. |
+| `hooks/register.ts` | `ui.render` (`AssistantMessage`) | Replaces closed, top-level `mermaid` blocks with inline SVGs (up to 128 KB). Blocks that are still streaming, nested inside another fence, or invalid remain as markdown. |
+| `scripts/context.mjs` | `SessionStart` | Adds diagram guidance once at session start (and after `/clear` or compaction) so it stays in the prompt cache. |
+| `scripts/check.mjs` | `Stop` | Parses `mermaid` blocks in the final reply. If any fail, sends Pele's line/column error back to Claude for one retry. |
 
-The guidance and the check are command hooks rather than mod hooks on purpose:
-in a session an organization manages, and in cloud sessions, a mod a person
-installs has its `prompt.compose` and `classic.Stop` hooks passed over, while
-plugin command hooks still run.
+## Configuration
 
-## Requirements
+| Option | Values | Default | Description |
+| --- | --- | --- | --- |
+| `guidance` | `tuned`, `full`, `compact`, `minimal`, `off` | `tuned` | Context injected at session start. Changes take effect on the next session. |
+| `check` | `true`, `false` | `true` | Validate `mermaid` blocks at turn end and retry once on parse errors. |
 
-`node` on the PATH (18 or later), for the two command hooks. Drawing needs nothing.
+### `guidance` levels
 
-## Where diagrams draw
-
-The Claude desktop app's Code tab and the VS Code extension. The terminal and
-the mobile app have no SVG element, so they keep the source; the guidance and
-the parse check work everywhere.
-
-## Options
-
-| Option | Values | Default |
+| Value | Tokens | Contents |
 | --- | --- | --- |
-| `guidance` | `tuned`, `full`, `compact`, `minimal`, `off` | `tuned` |
-| `check` | `true`, `false` | `true` |
+| `tuned` | ~1,130 | When to use diagrams, all 32 type names, and minimal examples for the 8 less-common types. |
+| `full` | ~2,960 | Usage guidelines, formatting rules, and examples for all 32 types. |
+| `compact` | ~610 | Brief usage note and all 32 type names. |
+| `minimal` | ~110 | Short note that `mermaid` blocks render inline. |
+| `off` | 0 | No guidance injected. |
 
-| `guidance` | What Claude is told | Tokens |
-| --- | --- | --- |
-| `tuned` | when a diagram belongs, the name of every one of the 32 types Pele draws, and a worked skeleton only for the 8 types that are written wrongly or avoided without one | about 1,130 |
-| `full` | when a diagram belongs and when it does not, a worked skeleton for every type, and how to write one that reads well | about 2,960 |
-| `compact` | when a diagram belongs and the name of every type | about 610 |
-| `minimal` | only that mermaid blocks render inline | about 110 |
-| `off` | nothing | 0 |
+## Supported diagram types
 
-`tuned` is the default because in the ablation it drew the expected type as
-often as `full` (90 and 87 of 96 runs across the 32 types, on
-claude-opus-5-5) for 38% of the tokens.
+Pele renders 32 Mermaid diagram types:
 
-An option that is not set uses its default. The hooks read options from the
-`CLAUDE_PLUGIN_OPTION_*` variables Claude Code sets, not from
-`${user_config.*}` arguments, because an argument naming an unset option
-fails the whole hook.
+- **Core**: `flowchart`, `sequenceDiagram`, `stateDiagram-v2`, `erDiagram`, `classDiagram`, `swimlane-beta`, `treeView-beta`, `xychart`
+- **Charts & planning**: `gantt`, `timeline`, `gitGraph`, `mindmap`, `pie`, `treemap-beta`, `sankey`, `quadrantChart`, `radar-beta`, `kanban`, `journey`, `venn-beta`
+- **Architecture & specialized**: `architecture-beta`, `C4Context`, `block`, `packet`, `ishikawa-beta`, `railroad-ebnf-beta`, `eventmodeling`, `requirementDiagram`, `agentflow-beta`, `cynefin-beta`, `usecase-beta`, `wardley-beta`
 
-## Cost
+## Development
 
-The guidance is fixed text, given once at the start of the conversation, so it
-is part of the cached prefix of every later request. It is not repeated: in
-the ablation it still worked 19 turns and 150,000 tokens later, and a
-per-turn reminder added nothing. A changed `guidance` option takes effect at
-the next session start.
+```sh
+claude plugin test .                 # UI rendering, fence splitting, and guidance examples
+node --test scripts/hooks.test.mjs   # SessionStart and Stop hooks
+```
 
-## Changing the guidance
-
-`hooks/guidance.js` holds it. `CORE`, `MORE` and `EXTRA` are the rows: a type,
-the shape of content it is for, and the smallest source that draws one. `full`
-shows every row; `tuned` shows a row's phrase or skeleton only if the type is
-in `BY_TRIGGER` or `BY_SKELETON`. The tests render every skeleton, so a row
-that stops parsing fails them.
-
-## Tests
-
-    claude plugin test .                 # the mod: splitting, drawing, skeletons
-    node --test scripts/hooks.test.mjs   # the two command hooks
-
-## Ablation
-
-`ablation/` holds the harness, every reply and the scores behind the numbers
-above: the guidance settings compared type by type on two models, which
-types need a skeleton, and whether SessionStart is the right place for the
-text. See `ablation/README.md`.
-
-## Updating Pele
-
-Replace `hooks/vendor/pele.js` with `dist/pele.js` from the `pele` npm package
-and run the tests.
+- **Editing guidance**: Prompt text and type definitions live in `hooks/guidance.js`. Every example is rendered by the test suite.
+- **Updating Pele**: Replace `hooks/vendor/pele.js` with `dist/pele.js` from the `pele` npm package and run the tests.
+- **Guidance benchmarks**: See [ablation/README.md](ablation/README.md) for the evaluation harness and results behind the `tuned` default.
