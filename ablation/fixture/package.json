@@ -1,0 +1,1 @@
+{ "name": "orderly", "version": "1.4.0", "private": true, "type": "module", "scripts": { "start": "node src/server.js", "worker": "node src/worker.js" } }
