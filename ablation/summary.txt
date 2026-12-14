@@ -1,0 +1,151 @@
+runs scored: 618
+
+== positive
+off      n=39  diagram   0%  expected-type   0%  flowchart-only   n/a  blocks  0  parse-fail 0  ascii/arrows  23%  out-tokens 1113
+minimal  n=39  diagram  82%  expected-type  74%  flowchart-only   3%  blocks 32  parse-fail 0  ascii/arrows   8%  out-tokens 1402
+full     n=39  diagram  92%  expected-type  92%  flowchart-only   0%  blocks 37  parse-fail 0  ascii/arrows   0%  out-tokens 1259
+
+== midtask
+off      n=18  diagram   0%  expected-type   0%  flowchart-only   n/a  blocks  0  parse-fail 0  ascii/arrows  17%  out-tokens 2732
+minimal  n=18  diagram  78%  expected-type  78%  flowchart-only  36%  blocks 15  parse-fail 0  ascii/arrows   0%  out-tokens 2907
+full     n=18  diagram 100%  expected-type  94%  flowchart-only  22%  blocks 23  parse-fail 0  ascii/arrows   6%  out-tokens 2771
+
+== negative
+off      n=18  diagram   0%  expected-type   0%  flowchart-only   n/a  blocks  0  parse-fail 0  ascii/arrows   0%  out-tokens 93
+minimal  n=18  diagram   0%  expected-type   0%  flowchart-only   n/a  blocks  0  parse-fail 0  ascii/arrows   0%  out-tokens 96
+compact  n=18  diagram   0%  expected-type   0%  flowchart-only   n/a  blocks  0  parse-fail 0  ascii/arrows   0%  out-tokens 98
+full     n=18  diagram   0%  expected-type   0%  flowchart-only   n/a  blocks  0  parse-fail 0  ascii/arrows   0%  out-tokens 92
+
+== proportions
+off      n=12  diagram   0%  expected-type   0%  flowchart-only   n/a  blocks  0  parse-fail 0  ascii/arrows   0%  out-tokens 909
+minimal  n=12  diagram  50%  expected-type  50%  flowchart-only   0%  blocks  6  parse-fail 0  ascii/arrows   0%  out-tokens 1128
+compact  n= 9  diagram  89%  expected-type  89%  flowchart-only   0%  blocks  8  parse-fail 0  ascii/arrows   0%  out-tokens 1054
+full     n=12  diagram  75%  expected-type  75%  flowchart-only   0%  blocks  9  parse-fail 0  ascii/arrows   0%  out-tokens 1039
+
+== syntax
+minimal  n=96  diagram 100%  expected-type  94%  flowchart-only   9%  blocks 96  parse-fail 4  ascii/arrows   3%  out-tokens 571
+compact  n= 6  diagram 100%  expected-type 100%  flowchart-only   0%  blocks  6  parse-fail 0  ascii/arrows   0%  out-tokens 264
+
+== local
+minimal  n=12  diagram  75%  expected-type  75%  flowchart-only   0%  blocks  9  parse-fail 0  ascii/arrows  25%  out-tokens 2190
+compact  n=12  diagram  83%  expected-type  67%  flowchart-only  20%  blocks 13  parse-fail 0  ascii/arrows  25%  out-tokens 2234
+full     n=12  diagram 100%  expected-type  67%  flowchart-only  25%  blocks 12  parse-fail 0  ascii/arrows   0%  out-tokens 2213
+
+== types
+compact  n=96  diagram  92%  expected-type  82%  flowchart-only  13%  blocks 91  parse-fail 1  ascii/arrows   3%  out-tokens 1307
+triggers n=96  diagram  96%  expected-type  86%  flowchart-only  13%  blocks 95  parse-fail 3  ascii/arrows   0%  out-tokens 1292
+
+== diagram types drawn, all groups
+off      (none)
+minimal  sequence 18, flowchart 16, state 11, er 9, pie 8, timeline 7, class 7, xychart 6, gantt 6, gitGraph 6, quadrantChart 6, treemap 4, architecture 3, block 3, c4 3, cynefin 3, eventmodeling 3, ishikawa 3, journey 3, kanban 3, mindmap 3, packet 3, radar 3, railroad 3, requirement 3, sankey 3, treeView 3, usecase 3, venn 3, wardley 3
+compact  flowchart 13, sequence 11, pie 8, timeline 6, treemap 6, swimlane 6, class 5, agentflow 5, packet 4, block 3, c4 3, cynefin 3, er 3, eventmodeling 3, gantt 3, gitGraph 3, journey 3, mindmap 3, quadrantChart 3, requirement 3, sankey 3, state 3, venn 3, wardley 3, xychart 3, ishikawa 2, radar 2, railroad 2
+triggers flowchart 12, sequence 6, c4 3, class 3, er 3, eventmodeling 3, gantt 3, gitGraph 3, ishikawa 3, journey 3, mindmap 3, packet 3, pie 3, quadrantChart 3, radar 3, railroad 3, requirement 3, sankey 3, state 3, swimlane 3, timeline 3, treeView 3, treemap 3, venn 3, wardley 3, xychart 3, agentflow 2, cynefin 2, block 1
+tuned    (none)
+full     sequence 18, flowchart 10, treeView 9, timeline 6, state 6, er 6, pie 6, class 5, xychart 3, gantt 3, gitGraph 3, quadrantChart 3, treemap 3
+
+== per prompt: replies with a diagram / with the expected type (of 3), types seen
+p01-oauth            off 0/0 []  |  minimal 3/3 [sequence]  |  full 3/3 [sequence]
+p02-tcp              off 0/0 []  |  minimal 3/3 [state]  |  full 3/3 [state]
+p03-blog-schema      off 0/0 []  |  minimal 3/3 [er]  |  full 3/3 [er]
+p04-go-layout        off 0/0 []  |  minimal 1/0 [flowchart]  |  full 3/3 [treeView]
+p05-js-history       off 0/0 []  |  minimal 1/1 [timeline]  |  full 3/3 [timeline]
+p06-latency          off 0/0 []  |  minimal 3/3 [xychart]  |  full 3/3 [xychart]
+p07-incident         off 0/0 []  |  minimal 3/3 [sequence]  |  full 3/3 [sequence]
+p08-observer         off 0/0 []  |  minimal 3/1 [sequence,class]  |  full 3/3 [class,sequence]
+p09-migration-plan   off 0/0 []  |  minimal 3/3 [gantt]  |  full 3/3 [gantt]
+p10-gitflow          off 0/0 []  |  minimal 3/3 [gitGraph]  |  full 3/3 [gitGraph]
+p11-prioritize       off 0/0 []  |  minimal 3/3 [quadrantChart]  |  full 3/3 [quadrantChart]
+p12-bundle           off 0/0 []  |  minimal 0/0 []  |  full 0/0 []
+p13-request-path     off 0/0 []  |  minimal 3/3 [sequence]  |  full 3/3 [sequence]
+m01-order-lifecycle  off 0/0 []  |  minimal 3/3 [state,sequence]  |  full 3/3 [sequence,state]
+m02-dependencies     off 0/0 []  |  minimal 3/3 [flowchart]  |  full 3/3 [flowchart]
+m03-double-charge    off 0/0 []  |  minimal 0/0 []  |  full 3/2 [sequence,flowchart]
+m04-refund-plan      off 0/0 []  |  minimal 2/2 [state]  |  full 3/3 [state,sequence]
+m05-data-model       off 0/0 []  |  minimal 3/3 [er]  |  full 3/3 [er]
+m06-repo-overview    off 0/0 []  |  minimal 3/3 [flowchart,state]  |  full 3/3 [treeView,flowchart]
+n01-port             off 0/0 []  |  minimal 0/0 []  |  compact 0/0 []  |  full 0/0 []
+n02-undo-commit      off 0/0 []  |  minimal 0/0 []  |  compact 0/0 []  |  full 0/0 []
+n03-process-thread   off 0/0 []  |  minimal 0/0 []  |  compact 0/0 []  |  full 0/0 []
+n04-rename           off 0/0 []  |  minimal 0/0 []  |  compact 0/0 []  |  full 0/0 []
+n05-affect           off 0/0 []  |  minimal 0/0 []  |  compact 0/0 []  |  full 0/0 []
+n06-304              off 0/0 []  |  minimal 0/0 []  |  compact 0/0 []  |  full 0/0 []
+q00-bundle-cut       off 0/0 []  |  minimal 0/0 []  |  full 0/0 []
+q01-electricity-mix  off 0/0 []  |  minimal 3/3 [pie]  |  compact 3/3 [pie]  |  full 3/3 [pie]
+q02-ci-cache         off 0/0 []  |  minimal 3/3 [pie,treemap]  |  compact 3/3 [treemap]  |  full 3/3 [treemap]
+q03-bundle-makeup    off 0/0 []  |  minimal 0/0 []  |  compact 2/2 [pie]  |  full 3/3 [pie]
+s-flowchart          minimal 3/3 [flowchart]
+s-sequence           minimal 3/3 [sequence]
+s-state              minimal 3/3 [state]
+s-er                 minimal 3/3 [er]
+s-class              minimal 3/3 [class]
+s-swimlane           minimal 3/0 [flowchart]  |  compact 3/3 [swimlane]
+s-treeView           minimal 3/3 [treeView]
+s-xychart            minimal 3/3 [xychart]
+s-gantt              minimal 3/3 [gantt]
+s-timeline           minimal 3/3 [timeline]
+s-gitGraph           minimal 3/3 [gitGraph]
+s-mindmap            minimal 3/3 [mindmap]
+s-pie                minimal 3/3 [pie]
+s-treemap            minimal 3/3 [treemap]
+s-sankey             minimal 3/3 [sankey]
+s-quadrantChart      minimal 3/3 [quadrantChart]
+s-radar              minimal 3/3 [radar]
+s-ishikawa           minimal 3/3 [ishikawa]
+s-architecture       minimal 3/3 [architecture]
+s-packet             minimal 3/3 [packet]
+s-railroad           minimal 3/3 [railroad]
+s-kanban             minimal 3/3 [kanban]
+s-venn               minimal 3/3 [venn]
+s-block              minimal 3/3 [block]
+s-c4                 minimal 3/3 [c4]
+s-eventmodeling      minimal 3/3 [eventmodeling] parse-fail 1
+s-requirement        minimal 3/3 [requirement] parse-fail 3
+s-journey            minimal 3/3 [journey]
+s-agentflow          minimal 3/0 [flowchart]  |  compact 3/3 [agentflow]
+s-cynefin            minimal 3/3 [cynefin]
+s-usecase            minimal 3/3 [usecase]
+s-wardley            minimal 3/3 [wardley]
+l-go-layout          minimal 0/0 []  |  compact 1/0 [flowchart]  |  full 3/3 [treeView]
+l-js-history         minimal 3/3 [timeline]  |  compact 3/3 [timeline]  |  full 3/3 [timeline]
+l-observer           minimal 3/3 [class]  |  compact 3/3 [class,sequence]  |  full 3/2 [sequence,class]
+l-double-charge      minimal 3/3 [sequence]  |  compact 3/2 [sequence,flowchart]  |  full 3/0 [flowchart]
+t-swimlane           compact 3/3 [swimlane]  |  triggers 3/3 [swimlane]
+t-mindmap            compact 3/3 [mindmap]  |  triggers 3/3 [mindmap]
+t-sankey             compact 3/3 [sankey]  |  triggers 3/3 [sankey]
+t-radar              compact 2/2 [radar]  |  triggers 3/3 [radar]
+t-ishikawa           compact 2/2 [ishikawa]  |  triggers 3/3 [ishikawa]
+t-architecture       compact 3/0 [flowchart]  |  triggers 3/0 [flowchart]
+t-packet             compact 3/3 [packet]  |  triggers 3/3 [packet]
+t-railroad           compact 3/2 [flowchart,railroad]  |  triggers 3/3 [railroad]
+t-kanban             compact 0/0 []  |  triggers 0/0 []
+t-venn               compact 3/3 [venn]  |  triggers 3/3 [venn]
+t-block              compact 3/3 [block,packet]  |  triggers 3/1 [flowchart,block]
+t-c4                 compact 3/3 [c4]  |  triggers 3/3 [c4]
+t-eventmodeling      compact 3/3 [eventmodeling] parse-fail 1  |  triggers 3/3 [eventmodeling] parse-fail 3
+t-requirement        compact 3/3 [requirement]  |  triggers 3/3 [requirement]
+t-journey            compact 3/3 [journey]  |  triggers 3/3 [journey]
+t-agentflow          compact 3/2 [agentflow,flowchart]  |  triggers 3/2 [flowchart,agentflow]
+t-cynefin            compact 3/3 [cynefin]  |  triggers 2/2 [cynefin]
+t-usecase            compact 2/0 [flowchart]  |  triggers 3/0 [flowchart]
+t-wardley            compact 3/3 [wardley]  |  triggers 3/3 [wardley]
+t-flowchart          compact 3/3 [flowchart]  |  triggers 3/3 [flowchart]
+t-sequence           compact 3/3 [sequence]  |  triggers 3/3 [sequence]
+t-state              compact 3/3 [state]  |  triggers 3/3 [state]
+t-er                 compact 3/3 [er]  |  triggers 3/3 [er]
+t-treeView           compact 1/0 [flowchart]  |  triggers 3/3 [treeView]
+t-timeline           compact 3/3 [timeline]  |  triggers 3/3 [timeline]
+t-xychart            compact 3/3 [xychart]  |  triggers 3/3 [xychart]
+t-class              compact 3/2 [class,sequence]  |  triggers 3/3 [class,sequence]
+t-gantt              compact 3/3 [gantt]  |  triggers 3/3 [gantt]
+t-gitGraph           compact 3/3 [gitGraph]  |  triggers 3/3 [gitGraph]
+t-quadrantChart      compact 3/3 [quadrantChart]  |  triggers 3/3 [quadrantChart]
+t-pie                compact 3/3 [pie]  |  triggers 3/3 [pie]
+t-treemap            compact 3/3 [treemap]  |  triggers 3/3 [treemap]
+
+== cache and cost
+off      mean cache read 20890  mean cache write 1876  list cost $7.18
+minimal  mean cache read 12128  mean cache write 942  list cost $11.55
+compact  mean cache read 15057  mean cache write 1705  list cost $10.88
+triggers mean cache read 19879  mean cache write 2061  list cost $8.51
+tuned    mean cache read 0  mean cache write 0  list cost $0.00
+full     mean cache read 20517  mean cache write 2770  list cost $10.38
