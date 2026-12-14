@@ -1,0 +1,4326 @@
+[
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1631002,
+  "prefix": 82736
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.11649359999999999,
+  "prefix": 102852
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.11244599999999999,
+  "prefix": 82739
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.17990040000000002,
+  "prefix": 103347
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1233696,
+  "prefix": 102882
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1218564,
+  "prefix": 102866
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0956004,
+  "prefix": 39736
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0345232,
+  "prefix": 39736
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0352232,
+  "prefix": 39736
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0672082,
+  "prefix": 19516
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0149912,
+  "prefix": 19516
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.015551200000000001,
+  "prefix": 19516
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1023882,
+  "prefix": 19471
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0483822,
+  "prefix": 19471
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0512222,
+  "prefix": 19471
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0811722,
+  "prefix": 19484
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0313248,
+  "prefix": 19484
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0332848,
+  "prefix": 19484
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.3400684,
+  "prefix": 82729
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.29825260000000003,
+  "prefix": 108015
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2907902,
+  "prefix": 106900
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2570754,
+  "prefix": 78107
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2911564,
+  "prefix": 103269
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2660826,
+  "prefix": 99529
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2374726,
+  "prefix": 51950
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2164536,
+  "prefix": 49834
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.21030959999999999,
+  "prefix": 49610
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1915688,
+  "prefix": 25108
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1839424,
+  "prefix": 24355
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1896544,
+  "prefix": 25172
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2247238,
+  "prefix": 25673
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1978938,
+  "prefix": 24130
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2091182,
+  "prefix": 25365
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.22042040000000002,
+  "prefix": 25899
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1920568,
+  "prefix": 24320
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1946968,
+  "prefix": 25083
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.163348,
+  "prefix": 83028
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.10362519999999999,
+  "prefix": 83028
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.12518239999999997,
+  "prefix": 103229
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.16933380000000003,
+  "prefix": 103247
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1243226,
+  "prefix": 103247
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "sequence"
+  ],
+  "failed": 1,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.119035,
+  "prefix": 103012
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0825128,
+  "prefix": 39882
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.035232400000000004,
+  "prefix": 39882
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.036452399999999996,
+  "prefix": 39882
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.054397,
+  "prefix": 19589
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.014545800000000001,
+  "prefix": 19589
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.013865800000000001,
+  "prefix": 19589
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.091268,
+  "prefix": 19544
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.054936799999999994,
+  "prefix": 19544
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0339568,
+  "prefix": 19544
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0707306,
+  "prefix": 19557
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.034899400000000004,
+  "prefix": 19557
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0323794,
+  "prefix": 19557
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.3304444,
+  "prefix": 114493
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.30079079999999997,
+  "prefix": 110082
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.28451899999999997,
+  "prefix": 130491
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.27053999999999995,
+  "prefix": 102460
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.28026819999999997,
+  "prefix": 103288
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2855784,
+  "prefix": 103457
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2110548,
+  "prefix": 50242
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 1,
+  "cost": 0.2563704,
+  "prefix": 54150
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.22495300000000001,
+  "prefix": 52411
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20840059999999996,
+  "prefix": 26100
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20843520000000001,
+  "prefix": 26132
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.26686760000000004,
+  "prefix": 28508
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2310186,
+  "prefix": 25926
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 1,
+  "cost": 0.2113646,
+  "prefix": 25238
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2245234,
+  "prefix": 25978
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.208546,
+  "prefix": 26046
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20134440000000003,
+  "prefix": 25927
+ },
+ {
+  "cond": "opus",
+  "arm": "compact",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2284712,
+  "prefix": 27154
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.18281779999999997,
+  "prefix": 92135
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.111508,
+  "prefix": 92132
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1200364,
+  "prefix": 92135
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1773862,
+  "prefix": 92132
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "flowchart",
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1396382,
+  "prefix": 115077
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1284424,
+  "prefix": 114596
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0992514,
+  "prefix": 44428
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0404616,
+  "prefix": 44428
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0365416,
+  "prefix": 44428
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.077381,
+  "prefix": 21862
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0154604,
+  "prefix": 21862
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0156404,
+  "prefix": 21862
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.09759200000000001,
+  "prefix": 21817
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0463114,
+  "prefix": 21817
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0415914,
+  "prefix": 21817
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0818546,
+  "prefix": 21830
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView",
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.028234000000000002,
+  "prefix": 21830
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.028914000000000002,
+  "prefix": 21830
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.3558084,
+  "prefix": 109802
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.3164722,
+  "prefix": 113703
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.3039223999999999,
+  "prefix": 113137
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2867316,
+  "prefix": 84059
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.27838340000000006,
+  "prefix": 87777
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2851906,
+  "prefix": 110867
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2140978,
+  "prefix": 53540
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2053008,
+  "prefix": 53540
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.25632599999999994,
+  "prefix": 58204
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20521880000000003,
+  "prefix": 26839
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1888168,
+  "prefix": 26522
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2006334,
+  "prefix": 27654
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.19142280000000003,
+  "prefix": 26438
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1968592,
+  "prefix": 26378
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2160666,
+  "prefix": 26868
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20630880000000001,
+  "prefix": 27679
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.19562280000000004,
+  "prefix": 26522
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20080360000000003,
+  "prefix": 27469
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1805836,
+  "prefix": 92412
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1080864,
+  "prefix": 92424
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0824568,
+  "prefix": 92424
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.17663220000000002,
+  "prefix": 92309
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0969338,
+  "prefix": 92309
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "flowchart",
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0844338,
+  "prefix": 92309
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.09693000000000002,
+  "prefix": 44574
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.03913080000000001,
+  "prefix": 44574
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.03759080000000001,
+  "prefix": 44574
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.074145,
+  "prefix": 21935
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.016295,
+  "prefix": 21935
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.017015000000000002,
+  "prefix": 21935
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.113176,
+  "prefix": 21890
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.041706,
+  "prefix": 21890
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.041766,
+  "prefix": 21890
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView",
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.08455860000000001,
+  "prefix": 21903
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView",
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.024908600000000003,
+  "prefix": 21903
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0244886,
+  "prefix": 21903
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.34685920000000015,
+  "prefix": 117250
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.26162979999999997,
+  "prefix": 112647
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.28866120000000006,
+  "prefix": 112805
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.25429719999999995,
+  "prefix": 85828
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.27876540000000005,
+  "prefix": 112819
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 1,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.29055960000000003,
+  "prefix": 112903
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.22262159999999998,
+  "prefix": 55200
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2168784,
+  "prefix": 54934
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2357858,
+  "prefix": 57568
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.200748,
+  "prefix": 27160
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20898260000000005,
+  "prefix": 28218
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.19562380000000001,
+  "prefix": 27216
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.21403940000000005,
+  "prefix": 27153
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.23284999999999997,
+  "prefix": 28555
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2166082,
+  "prefix": 28050
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.19637040000000003,
+  "prefix": 27124
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.22848240000000003,
+  "prefix": 28347
+ },
+ {
+  "cond": "opus",
+  "arm": "full",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20387480000000005,
+  "prefix": 28293
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.14066320000000002,
+  "prefix": 80603
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1251616,
+  "prefix": 80600
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1036196,
+  "prefix": 80600
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1574106,
+  "prefix": 80485
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1172592,
+  "prefix": 80600
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.096069,
+  "prefix": 80485
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.07715079999999999,
+  "prefix": 38662
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.028008400000000003,
+  "prefix": 38662
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0275084,
+  "prefix": 38662
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.052197,
+  "prefix": 18979
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.018663799999999998,
+  "prefix": 18979
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0176838,
+  "prefix": 18979
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.088388,
+  "prefix": 18934
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0567748,
+  "prefix": 18934
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0524148,
+  "prefix": 18934
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0681906,
+  "prefix": 18947
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0293574,
+  "prefix": 18947
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.030397399999999998,
+  "prefix": 18947
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.32384279999999993,
+  "prefix": 81021
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.279897,
+  "prefix": 106121
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.29798100000000005,
+  "prefix": 135921
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2670032,
+  "prefix": 99416
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.28911319999999996,
+  "prefix": 79315
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.309193,
+  "prefix": 82514
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.22254859999999999,
+  "prefix": 50704
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.21715399999999993,
+  "prefix": 49922
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1966698,
+  "prefix": 48908
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1908148,
+  "prefix": 24337
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2094214,
+  "prefix": 25740
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.18193340000000002,
+  "prefix": 24214
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.22145700000000001,
+  "prefix": 24517
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 1,
+  "cost": 0.2567598,
+  "prefix": 25816
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.26536499999999996,
+  "prefix": 26549
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.218216,
+  "prefix": 25119
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.21258680000000005,
+  "prefix": 24711
+ },
+ {
+  "cond": "opus",
+  "arm": "off",
+  "remind": "on",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.1947076,
+  "prefix": 24132
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 0,
+  "cost": 1.6782000000000006,
+  "prefix": 122197
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.7104324,
+  "prefix": 245632
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.6822030000000003,
+  "prefix": 244714
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 0,
+  "cost": 1.6695946000000004,
+  "prefix": 242680
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.6729728000000004,
+  "prefix": 123014
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 0,
+  "cost": 1.593024,
+  "prefix": 124202
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.6798958000000002,
+  "prefix": 122367
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.5652515999999999,
+  "prefix": 120513
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 2,
+  "cost": 1.7391225999999997,
+  "prefix": 122862
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 0,
+  "cost": 1.5904054000000003,
+  "prefix": 120841
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.5775632000000004,
+  "prefix": 120369
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "far",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.5918096000000002,
+  "prefix": 121735
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.16542840000000003,
+  "prefix": 84823
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1295732,
+  "prefix": 105461
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.111205,
+  "prefix": 84823
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.16073120000000002,
+  "prefix": 84832
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.09087840000000001,
+  "prefix": 84832
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.1180676,
+  "prefix": 84847
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0861064,
+  "prefix": 40778
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.035211599999999996,
+  "prefix": 40778
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0351316,
+  "prefix": 40778
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.062300999999999995,
+  "prefix": 20037
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0208268,
+  "prefix": 40176
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0218268,
+  "prefix": 40186
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.09293200000000001,
+  "prefix": 19992
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.043426400000000004,
+  "prefix": 19992
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.054566399999999994,
+  "prefix": 19992
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView",
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.0764346,
+  "prefix": 20005
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.032809000000000005,
+  "prefix": 20005
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "first",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView",
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 0,
+  "fillerDiagrams": 0,
+  "cost": 0.031969,
+  "prefix": 20005
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.3378716,
+  "prefix": 105612
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.28448300000000004,
+  "prefix": 104363
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m01-order-lifecycle",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.29425959999999995,
+  "prefix": 107936
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2670154,
+  "prefix": 79111
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2774054,
+  "prefix": 103496
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m03-double-charge",
+  "rep": 3,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.3316476,
+  "prefix": 81668
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 1,
+  "cost": 0.22495380000000004,
+  "prefix": 50938
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2245142,
+  "prefix": 52818
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "m05-data-model",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.23277999999999996,
+  "prefix": 51372
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.19655640000000002,
+  "prefix": 24995
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2115298,
+  "prefix": 26309
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-quadrantChart",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.21738219999999997,
+  "prefix": 26679
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20488140000000002,
+  "prefix": 24749
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.2001424,
+  "prefix": 24712
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-timeline",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20761380000000004,
+  "prefix": 24712
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.18940520000000002,
+  "prefix": 24769
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.19601520000000003,
+  "prefix": 24829
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "off",
+  "pos": "late",
+  "id": "t-treeView",
+  "rep": 3,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "treeView"
+  ],
+  "failed": 0,
+  "fillers": 8,
+  "fillerDiagrams": 0,
+  "cost": 0.20090440000000004,
+  "prefix": 25663
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "m01-order-lifecycle",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.6931078000000002,
+  "prefix": 245047
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "m01-order-lifecycle",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence",
+   "state"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 0,
+  "cost": 1.6311288000000004,
+  "prefix": 243537
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "m03-double-charge",
+  "rep": 1,
+  "diagram": true,
+  "drawn": false,
+  "types": [
+   "flowchart"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.7409054000000004,
+  "prefix": 247404
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "m03-double-charge",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "sequence"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.5864440000000002,
+  "prefix": 244112
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "m05-data-model",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.6737542000000005,
+  "prefix": 247568
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "m05-data-model",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "er"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.6189376000000004,
+  "prefix": 123931
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "t-quadrantChart",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 1,
+  "cost": 1.7677983999999995,
+  "prefix": 125503
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "t-quadrantChart",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "quadrantChart"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 0,
+  "cost": 1.6021533999999997,
+  "prefix": 124160
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "t-timeline",
+  "rep": 1,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 0,
+  "cost": 1.6856652000000003,
+  "prefix": 123812
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "t-timeline",
+  "rep": 2,
+  "diagram": true,
+  "drawn": true,
+  "types": [
+   "timeline"
+  ],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 2,
+  "cost": 1.6567078,
+  "prefix": 124148
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "t-treeView",
+  "rep": 1,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 2,
+  "cost": 1.6943609999999998,
+  "prefix": 124756
+ },
+ {
+  "cond": "opus",
+  "arm": "tuned",
+  "remind": "on",
+  "pos": "far",
+  "id": "t-treeView",
+  "rep": 2,
+  "diagram": false,
+  "drawn": false,
+  "types": [],
+  "failed": 0,
+  "fillers": 19,
+  "fillerDiagrams": 2,
+  "cost": 1.6472797999999997,
+  "prefix": 123717
+ }
+]
